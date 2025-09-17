@@ -1,0 +1,3 @@
+To address the issue of sparse samples for steel structure weld crack data, we trained StyleGAN3 on existing steel structure weld crack images to generate a synthetic dataset. The synthetic dataset comprises a total of 5,100 images, each with a resolution of 512×512 pixels.
+
+In the dataset, we randomly divided 5,000 generated images into a training set containing 4,080 images and a validation set containing 1,020 images. Additionally, we manually annotated both the training and validation sets with precise labels, enabling users to directly utilize them for object detection training.
